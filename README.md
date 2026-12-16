@@ -87,7 +87,4 @@ which local validations were actually executed.
 ## Academic context and team contributions
 
 Trabajo Práctico 2, Redes de Computadoras (TA-048), FIUBA (Universidad de Buenos
-Aires). Collaborative work by Martino De Ninis, Tomás García Alimena and Rodrigo
-Spano, as recorded by the original Git history. The controller, NAT/ARP behavior
-and topology are presented as team work. The snapshot omits the original history
-and private tests; it does not imply exclusive authorship.
+Aires). 
