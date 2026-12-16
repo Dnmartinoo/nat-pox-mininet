@@ -84,7 +84,6 @@ are intentionally absent from this public snapshot. Manual Mininet validation
 must be run on the documented Linux environment; the publication report states
 which local validations were actually executed.
 
-## Academic context and team contributions
+## Academic context
 
-Trabajo Práctico 2, Redes de Computadoras (TA-048), FIUBA (Universidad de Buenos
-Aires). 
+Team project developed for Redes de Computadoras at the Facultad de Ingeniería, Universidad de Buenos Aires (FIUBA).
